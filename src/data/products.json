@@ -1,0 +1,419 @@
+[
+  {
+    "id": 1,
+    "name": "Pro Wireless Headphones",
+    "price": 299.99,
+    "originalPrice": 399.99,
+    "category": "Electronics",
+    "rating": 4.8,
+    "reviews": 2341,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80",
+      "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?w=600&q=80"
+    ],
+    "description": "Experience studio-quality sound with our flagship wireless headphones. Featuring 40-hour battery life, active noise cancellation, and premium leather ear cushions for all-day comfort.",
+    "badge": "Best Seller",
+    "inStock": true,
+    "tags": ["wireless", "noise-cancelling", "premium"]
+  },
+  {
+    "id": 2,
+    "name": "Minimalist Leather Watch",
+    "price": 189.99,
+    "originalPrice": 249.99,
+    "category": "Fashion",
+    "rating": 4.7,
+    "reviews": 1876,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+      "https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80",
+      "https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=600&q=80"
+    ],
+    "description": "A timepiece that speaks volumes through restraint. Swiss-inspired movement housed in a brushed stainless steel case with genuine Italian leather strap.",
+    "badge": "New",
+    "inStock": true,
+    "tags": ["watch", "leather", "minimalist"]
+  },
+  {
+    "id": 3,
+    "name": "Ceramic Pour-Over Coffee Set",
+    "price": 79.99,
+    "originalPrice": 99.99,
+    "category": "Home & Living",
+    "rating": 4.9,
+    "reviews": 934,
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+      "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80"
+    ],
+    "description": "Handcrafted ceramic pour-over dripper with a walnut stand. Includes a matching ceramic mug and premium stainless steel mesh filter.",
+    "badge": "Top Rated",
+    "inStock": true,
+    "tags": ["coffee", "ceramic", "handcrafted"]
+  },
+  {
+    "id": 4,
+    "name": "Ultra-Slim Laptop 14\"",
+    "price": 1299.99,
+    "originalPrice": 1599.99,
+    "category": "Electronics",
+    "rating": 4.6,
+    "reviews": 3210,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
+      "https://images.unsplash.com/photo-1484788984921-03950022c38b?w=600&q=80"
+    ],
+    "description": "Featherlight at just 1.1kg, this 14-inch powerhouse packs a 12-core processor, 16GB RAM and a 2K OLED display into a precision-machined aluminium chassis.",
+    "badge": "Sale",
+    "inStock": true,
+    "tags": ["laptop", "ultrabook", "productivity"]
+  },
+  {
+    "id": 5,
+    "name": "Linen Oversized Blazer",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "category": "Fashion",
+    "rating": 4.5,
+    "reviews": 678,
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&q=80",
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80"
+    ],
+    "description": "Effortlessly chic, this relaxed-fit blazer in 100% European linen transitions seamlessly from boardroom to weekend brunch.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["blazer", "linen", "casual"]
+  },
+  {
+    "id": 6,
+    "name": "Marble & Gold Desk Organizer",
+    "price": 59.99,
+    "originalPrice": 79.99,
+    "category": "Home & Living",
+    "rating": 4.8,
+    "reviews": 445,
+    "image": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=80"
+    ],
+    "description": "Elevate your workspace with this genuine white marble organizer with 24k gold-plated accents. Keeps your essentials stylishly within reach.",
+    "badge": "New",
+    "inStock": true,
+    "tags": ["desk", "marble", "organizer"]
+  },
+  {
+    "id": 7,
+    "name": "Smart Fitness Tracker Pro",
+    "price": 129.99,
+    "originalPrice": 179.99,
+    "category": "Electronics",
+    "rating": 4.4,
+    "reviews": 5632,
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&q=80",
+      "https://images.unsplash.com/photo-1544117519-31a4b719223d?w=600&q=80"
+    ],
+    "description": "Track every heartbeat, step, and sleep cycle with surgical precision. 7-day battery, GPS, SpO2 monitoring and a stunning AMOLED display.",
+    "badge": "Best Seller",
+    "inStock": true,
+    "tags": ["fitness", "tracker", "health"]
+  },
+  {
+    "id": 8,
+    "name": "Leather Crossbody Bag",
+    "price": 219.99,
+    "originalPrice": 299.99,
+    "category": "Fashion",
+    "rating": 4.9,
+    "reviews": 1120,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80"
+    ],
+    "description": "Full-grain vegetable-tanned leather develops a rich patina over time. Features a padded interior, adjustable strap, and solid brass hardware.",
+    "badge": "Top Rated",
+    "inStock": true,
+    "tags": ["bag", "leather", "crossbody"]
+  },
+  {
+    "id": 9,
+    "name": "Bamboo Yoga Mat Premium",
+    "price": 89.99,
+    "originalPrice": 119.99,
+    "category": "Sports",
+    "rating": 4.7,
+    "reviews": 2203,
+    "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80"
+    ],
+    "description": "Sustainably harvested bamboo top layer fused with natural rubber base. Anti-slip, 6mm thick, with alignment markings and carrying strap.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["yoga", "bamboo", "eco-friendly"]
+  },
+  {
+    "id": 10,
+    "name": "Scented Soy Candle Set",
+    "price": 49.99,
+    "originalPrice": 64.99,
+    "category": "Home & Living",
+    "rating": 4.8,
+    "reviews": 887,
+    "image": "https://images.unsplash.com/photo-1602607514219-74ccb2f13d48?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1602607514219-74ccb2f13d48?w=600&q=80"
+    ],
+    "description": "Set of 3 hand-poured 100% soy wax candles in amber glass vessels. Fragrances: Sandalwood & Cedar, Bergamot & Vanilla, Linen & Sea Salt.",
+    "badge": "Sale",
+    "inStock": true,
+    "tags": ["candle", "soy", "aromatherapy"]
+  },
+  {
+    "id": 11,
+    "name": "4K Action Camera",
+    "price": 349.99,
+    "originalPrice": 449.99,
+    "category": "Electronics",
+    "rating": 4.6,
+    "reviews": 4120,
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&q=80"
+    ],
+    "description": "Shoot cinematic 4K60fps footage in conditions up to 10m underwater. 3-axis stabilisation, voice control and a 2-hour battery.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["camera", "4K", "waterproof"]
+  },
+  {
+    "id": 12,
+    "name": "Merino Wool Crew Sweater",
+    "price": 119.99,
+    "originalPrice": 159.99,
+    "category": "Fashion",
+    "rating": 4.5,
+    "reviews": 532,
+    "image": "https://images.unsplash.com/photo-1574180566232-aaad1b5b8450?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1574180566232-aaad1b5b8450?w=600&q=80"
+    ],
+    "description": "100% extra-fine Merino wool sourced from responsible farms in New Zealand. Machine washable, naturally temperature-regulating, and impossibly soft.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["sweater", "merino", "wool"]
+  },
+  {
+    "id": 13,
+    "name": "Adjustable Dumbbells Set",
+    "price": 299.99,
+    "originalPrice": 379.99,
+    "category": "Sports",
+    "rating": 4.8,
+    "reviews": 1567,
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80"
+    ],
+    "description": "Replace 15 sets of weights with one. Quick-select dial adjusts from 5 to 52.5 lbs in 2.5 lb increments. Compact tray included.",
+    "badge": "Best Seller",
+    "inStock": true,
+    "tags": ["dumbbells", "fitness", "home-gym"]
+  },
+  {
+    "id": 14,
+    "name": "Design Thinking Handbook",
+    "price": 39.99,
+    "originalPrice": 54.99,
+    "category": "Books",
+    "rating": 4.7,
+    "reviews": 2890,
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&q=80"
+    ],
+    "description": "The definitive guide to human-centred design by the world's leading design school. 320 pages packed with frameworks, case studies and exercises.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["book", "design", "creativity"]
+  },
+  {
+    "id": 15,
+    "name": "Portable Bluetooth Speaker",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "category": "Electronics",
+    "rating": 4.7,
+    "reviews": 6780,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80"
+    ],
+    "description": "360° immersive sound from an IP67-rated waterproof body. 24-hour playtime, USB-C charging, and True Wireless Stereo pairing.",
+    "badge": "Sale",
+    "inStock": true,
+    "tags": ["speaker", "bluetooth", "waterproof"]
+  },
+  {
+    "id": 16,
+    "name": "Handwoven Jute Rug 5x7",
+    "price": 179.99,
+    "originalPrice": 229.99,
+    "category": "Home & Living",
+    "rating": 4.5,
+    "reviews": 723,
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80"
+    ],
+    "description": "100% natural jute hand-loomed by artisans in Bangladesh. Earthy textures that warm any room while supporting fair-trade craftsmanship.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["rug", "jute", "handwoven"]
+  },
+  {
+    "id": 17,
+    "name": "Trail Running Shoes",
+    "price": 139.99,
+    "originalPrice": 179.99,
+    "category": "Sports",
+    "rating": 4.6,
+    "reviews": 3440,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80"
+    ],
+    "description": "Aggressive Vibram outsole grips loose terrain while the breathable mesh upper keeps your feet cool. 8mm drop, reinforced toe cap.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["shoes", "trail", "running"]
+  },
+  {
+    "id": 18,
+    "name": "Atomic Habits — Special Edition",
+    "price": 29.99,
+    "originalPrice": 39.99,
+    "category": "Books",
+    "rating": 4.9,
+    "reviews": 12540,
+    "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&q=80"
+    ],
+    "description": "The #1 New York Times bestseller. Special hardcover edition with exclusive author annotations and a new foreword on building identity-based habits.",
+    "badge": "Top Rated",
+    "inStock": true,
+    "tags": ["book", "habits", "self-improvement"]
+  },
+  {
+    "id": 19,
+    "name": "Electric Standing Desk",
+    "price": 599.99,
+    "originalPrice": 799.99,
+    "category": "Home & Living",
+    "rating": 4.7,
+    "reviews": 1876,
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80"
+    ],
+    "description": "Dual-motor lift system raises from 60cm to 125cm in 15 seconds. Programmable memory presets, cable management tray, and anti-collision sensor.",
+    "badge": "New",
+    "inStock": true,
+    "tags": ["desk", "standing", "ergonomic"]
+  },
+  {
+    "id": 20,
+    "name": "Polarised Aviator Sunglasses",
+    "price": 94.99,
+    "originalPrice": 129.99,
+    "category": "Fashion",
+    "rating": 4.6,
+    "reviews": 2108,
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80"
+    ],
+    "description": "Titanium frames with polarised TAC lenses that eliminate 99.9% of glare. UV400 protection. Includes premium leather case.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["sunglasses", "polarised", "titanium"]
+  },
+  {
+    "id": 21,
+    "name": "Stainless Steel Water Bottle",
+    "price": 44.99,
+    "originalPrice": 59.99,
+    "category": "Sports",
+    "rating": 4.8,
+    "reviews": 8920,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80"
+    ],
+    "description": "Triple-wall vacuum insulation keeps drinks cold for 48h or hot for 24h. 32oz capacity, leak-proof lid, BPA-free stainless steel.",
+    "badge": "Best Seller",
+    "inStock": true,
+    "tags": ["bottle", "insulated", "eco-friendly"]
+  },
+  {
+    "id": 22,
+    "name": "Mechanical Keyboard TKL",
+    "price": 169.99,
+    "originalPrice": 219.99,
+    "category": "Electronics",
+    "rating": 4.7,
+    "reviews": 4567,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&q=80"
+    ],
+    "description": "Tenkeyless form factor with hot-swap PCB. Ships with premium PBT double-shot keycaps, silent linear switches, and per-key RGB.",
+    "badge": null,
+    "inStock": true,
+    "tags": ["keyboard", "mechanical", "RGB"]
+  },
+  {
+    "id": 23,
+    "name": "Silk Pillowcase Set",
+    "price": 69.99,
+    "originalPrice": 89.99,
+    "category": "Home & Living",
+    "rating": 4.8,
+    "reviews": 3102,
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80"
+    ],
+    "description": "22 momme 100% mulberry silk in a 600-thread-count weave. Reduces hair breakage and skin creasing. Set of 2 with hidden zipper closure.",
+    "badge": "New",
+    "inStock": false,
+    "tags": ["silk", "pillowcase", "sleep"]
+  },
+  {
+    "id": 24,
+    "name": "Psychology of Money",
+    "price": 24.99,
+    "originalPrice": 34.99,
+    "category": "Books",
+    "rating": 4.8,
+    "reviews": 9870,
+    "image": "https://images.unsplash.com/photo-1592496431122-2349e0fbc666?w=600&q=80",
+    "images": [
+      "https://images.unsplash.com/photo-1592496431122-2349e0fbc666?w=600&q=80"
+    ],
+    "description": "Morgan Housel's timeless exploration of how money, greed, and happiness intersect. 19 short stories on the strange ways people think about money.",
+    "badge": "Top Rated",
+    "inStock": true,
+    "tags": ["book", "finance", "psychology"]
+  }
+]
